@@ -1,0 +1,3 @@
+Project Launcher
+Version: 0.1.0
+Channel: Offline-first / Windows

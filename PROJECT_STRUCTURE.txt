@@ -1,0 +1,14 @@
+PROJECT LAUNCHER — структура готового репозитория
+
+launcher.py                 основное приложение (Tkinter, без сторонних runtime-зависимостей)
+run_launcher.bat             запуск из исходников на Windows
+build_exe.bat                сборка ProjectLauncher.exe через PyInstaller на Windows
+PACKAGE_RELEASE.bat          создание ProjectLauncher-Windows.zip для GitHub Releases
+README_RU.md                 документация и сценарии использования
+.gitattributes               настройки Git LFS для крупных артефактов
+.gitignore                   исключения для репозитория
+
+Проекты, настройки и локальные релизы хранятся отдельно от файлов программы:
+%LOCALAPPDATA%\ProjectLauncher\
+
+GitHub-репозиторий для лаунчера будет отдельным от репозитория игры.
